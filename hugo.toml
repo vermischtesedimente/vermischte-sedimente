@@ -1,0 +1,5 @@
+baseURL = 'https://vermischte-sedimente.de/'
+locale = 'de-DE'
+defaultContentLanguage = 'de'
+title = 'vermischte Sedimente'
+theme = 'PaperMod'
