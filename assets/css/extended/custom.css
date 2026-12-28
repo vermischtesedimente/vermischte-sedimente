@@ -1,0 +1,23 @@
+:root {
+  --theme: #f7f3ec;
+  --entry: #fffdf9;
+  --primary: #2b2420;
+  --secondary: #6b5e53;
+  --tertiary: #d8cfc2;
+  --content: #2e2722;
+  --border: #e7dfd3;
+}
+:root[data-theme="dark"], .dark {
+  --theme: #1f1b18;
+  --entry: #2a2521;
+  --primary: #e8e0d6;
+  --secondary: #a89b8e;
+  --tertiary: #4a413a;
+  --content: #ddd3c8;
+  --border: #3a332d;
+}
+.post-content {
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}

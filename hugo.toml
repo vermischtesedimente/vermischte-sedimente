@@ -3,3 +3,24 @@ locale = 'de-DE'
 defaultContentLanguage = 'de'
 title = 'vermischte Sedimente'
 theme = 'PaperMod'
+
+[params]
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  [params.homeInfoParams]
+    Title = 'vermischte sedimente'
+    Content = 'abgelagert, aufgewirbelt'
+
+[[menus.main]]
+  name = 'Über mich'
+  pageRef = '/ueber-mich'
+  weight = 10
+[[menus.main]]
+  name = 'Impressum'
+  pageRef = '/impressum'
+  weight = 20
+[[menus.main]]
+  name = 'Datenschutz'
+  pageRef = '/datenschutz'
+  weight = 30
